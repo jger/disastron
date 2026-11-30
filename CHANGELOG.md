@@ -2,6 +2,13 @@
 
 All notable changes will be documented in this file.
 
+## [1.8.3](https://github.com/jger/disastron/compare/v1.8.2...v1.8.3) (2026-11-30)
+
+
+### Bug Fixes
+
+* upgrade Flutter SDK to 3.50.1 and update dependencies ([a386bba](https://github.com/jger/disastron/commit/a386bbaa5edbc34a2b844c66d41fa49b11ea6238))
+
 ## [1.8.2](https://github.com/jger/disastron/compare/v1.8.1...v1.8.2) (2026-11-28)
 
 
