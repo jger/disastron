@@ -1,7 +1,7 @@
 import 'package:auto_route/auto_route.dart';
 import 'package:disastron/features/inference/presentation/widgets/model_setup_widget.dart';
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 @RoutePage()
 class ModelConfigPage extends StatelessWidget {

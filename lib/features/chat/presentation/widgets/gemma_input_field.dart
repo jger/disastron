@@ -4,8 +4,8 @@ import 'package:disastron/features/chat/data/gemma_service.dart';
 import 'package:disastron/features/chat/presentation/chat_handlers.dart';
 import 'package:disastron/features/chat/presentation/widgets/chat_message.dart';
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_edge_ai/flutter_edge_ai.dart';
+import 'package:material_ui/material_ui.dart';
 
 class GemmaInputField extends StatefulWidget {
   const GemmaInputField({

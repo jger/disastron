@@ -1,6 +1,6 @@
 import 'package:connectivity_plus/connectivity_plus.dart';
 import 'package:disastron/features/inference/domain/predefined_inference_model.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Returns true when download may proceed. On non‑Wi‑Fi / non‑Ethernet, shows a
 /// blocking confirmation dialog first.

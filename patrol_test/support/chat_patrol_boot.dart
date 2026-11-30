@@ -10,9 +10,9 @@ import 'package:disastron/features/chat/presentation/widgets/gemma_input_field.d
 import 'package:disastron/features/inference/data/model_registry_store.dart';
 import 'package:disastron/features/inference/presentation/model_install_orchestrator.dart';
 import 'package:disastron/main.dart' as app;
-import 'package:flutter/material.dart';
 import 'package:flutter_edge_ai/flutter_edge_ai.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:path/path.dart' as p;
 import 'package:path_provider/path_provider.dart';
 import 'package:patrol/patrol.dart';

@@ -2,7 +2,7 @@
 // Copyright (c) 2024-2026 Jannis Gerardis
 
 import 'package:disastron/features/emergency/domain/sos_morse_codec.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Live Morse visualization for the SOS overlay message field.
 class SosMorseDisplay extends StatelessWidget {

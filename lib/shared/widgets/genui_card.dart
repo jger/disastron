@@ -1,5 +1,5 @@
 import 'package:disastron/core/theme/app_spacing.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Lightweight GenUI-style surfaced card for structured prompts (chat + wiki).
 class GenUiCard extends StatelessWidget {

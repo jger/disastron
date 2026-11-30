@@ -9,8 +9,9 @@ import 'package:disastron/features/inference/domain/inference_path_utils.dart';
 import 'package:disastron/features/inference/domain/model_install_domain_error.dart';
 import 'package:disastron/features/inference/domain/predefined_models.dart';
 import 'package:flutter/foundation.dart' show kIsWeb;
-import 'package:flutter_edge_ai/core/di/service_registry.dart';
 import 'package:flutter_edge_ai/flutter_edge_ai.dart';
+// ignore: implementation_imports
+import 'package:flutter_edge_ai/src/di/service_registry.dart';
 import 'package:path_provider/path_provider.dart';
 
 class ColdStartRestoreResult {

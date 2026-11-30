@@ -5,8 +5,8 @@ import 'package:disastron/features/chat/chat.dart';
 import 'package:disastron/features/home/home.dart';
 import 'package:disastron/features/wiki/wiki.dart';
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:svg_flutter/svg_flutter.dart';
 
 class AppAppBar extends ConsumerStatefulWidget implements PreferredSizeWidget {

@@ -7,8 +7,8 @@ import 'package:disastron/features/dashboard/presentation/dashboard_weather_prov
 import 'package:disastron/features/dashboard/presentation/widgets/dashboard_banners.dart';
 import 'package:disastron/features/dashboard/presentation/widgets/dashboard_status_card.dart';
 import 'package:disastron/features/dashboard/presentation/widgets/dashboard_tool_grid.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Main dashboard scrollable body: status, quick actions.
 class DashboardHomeBody extends ConsumerWidget {

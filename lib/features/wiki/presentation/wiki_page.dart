@@ -15,9 +15,9 @@ import 'package:disastron/router/routes.gr.dart';
 import 'package:disastron/shared/widgets/genui_card.dart';
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/foundation.dart' show kIsWeb;
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/legacy.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 final wikiSearchActiveProvider = StateProvider<bool>((ref) => false);
 final wikiSearchQueryProvider = StateProvider<String>((ref) => '');

@@ -1,8 +1,8 @@
 import 'package:disastron/features/inference/presentation/local_gemma_model_provider.dart';
 import 'package:disastron/features/inference/presentation/model_install_status_copy.dart';
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Resume or discard a network download interrupted by cancel, app kill, or network loss.
 class InterruptedDownloadPanel extends ConsumerWidget {

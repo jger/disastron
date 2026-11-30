@@ -1,8 +1,8 @@
 import 'package:disastron/app/app_locales.dart';
 import 'package:disastron/app/locale_provider.dart';
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// First-launch language picker; must confirm before dismiss (barrier locked).
 Future<void> showInitialLanguageDialog(

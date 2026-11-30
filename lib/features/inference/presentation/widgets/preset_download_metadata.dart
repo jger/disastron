@@ -1,5 +1,5 @@
 import 'package:disastron/features/inference/domain/predefined_inference_model.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Subtitle for preset list tiles: description + download metadata line.
 class PresetDownloadMetadataSubtitle extends StatelessWidget {

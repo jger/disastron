@@ -2,8 +2,8 @@
 // Copyright (c) 2024-2026 Jannis Gerardis
 
 import 'package:disastron/features/chat/presentation/widgets/loading_widget.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() {
   testWidgets(

@@ -2,8 +2,8 @@ import 'package:disastron/features/wiki/presentation/wiki_article_sheet.dart';
 import 'package:disastron/features/wiki/presentation/wiki_models.dart';
 import 'package:disastron/features/wiki/presentation/wiki_pack_provider.dart';
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Opens a bundled wiki article by [articleId] (e.g. from dashboard or `wiki:` links).
 Future<void> openWikiArticleById(

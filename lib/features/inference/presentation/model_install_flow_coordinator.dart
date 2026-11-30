@@ -4,8 +4,8 @@ import 'package:disastron/features/inference/domain/predefined_models.dart';
 import 'package:disastron/features/inference/presentation/huggingface_token_prompt_dialog.dart';
 import 'package:disastron/features/inference/presentation/huggingface_token_provider.dart';
 import 'package:disastron/features/inference/presentation/local_gemma_model_provider.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Shared preflight for dashboard + settings: token gate, metered confirm, install phase UI.
 Future<bool> coordinateInferenceNetworkInstallPreflight({

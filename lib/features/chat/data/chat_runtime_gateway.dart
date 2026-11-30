@@ -11,7 +11,7 @@ abstract class ChatRuntimeGateway {
 
   /// The active model's real [ModelType], or null when none is installed.
   ///
-  /// [InferenceModel.createChat] defaults an omitted `modelType` to
+  /// [InferenceModel.openChat] defaults an omitted `modelType` to
   /// [ModelType.gemmaIt], which silently puts a gemma4 model on gemmaIt's
   /// thinking-filter and function-call-parsing branches.
   ModelType? activeModelType();

@@ -7,10 +7,10 @@ import 'package:disastron/features/chat/data/chat_runtime_gateway.dart';
 import 'package:flutter_edge_ai/flutter_edge_ai.dart';
 
 /// Stand-in for [InferenceChat] that records queries and replays a scripted
-/// response stream. [InferenceChat.sessionCreator] is nullable, so no
-/// [InferenceModelSession] is ever built.
-class FakeInferenceChat extends InferenceChat {
-  FakeInferenceChat() : super(sessionCreator: null, maxTokens: 2048);
+/// response stream. Implements [InferenceChat] directly so `@nonVirtual`
+/// engine hooks on the real class do not block test doubles.
+class FakeInferenceChat implements InferenceChat {
+  FakeInferenceChat();
 
   /// Messages handed to [addQuery], in order.
   final List<Message> queries = <Message>[];
@@ -30,6 +30,9 @@ class FakeInferenceChat extends InferenceChat {
   int clearHistoryCallCount = 0;
 
   List<Message>? lastClearHistoryReplay;
+
+  @override
+  List<Message> get fullHistory => List<Message>.unmodifiable(queries);
 
   @override
   Future<void> addQuery(Message message) async => queries.add(message);
@@ -76,14 +79,17 @@ class FakeInferenceChat extends InferenceChat {
 
   @override
   Future<void> close() async => closed = true;
+
+  @override
+  dynamic noSuchMethod(Invocation invocation) => super.noSuchMethod(invocation);
 }
 
-/// Stand-in for [InferenceModel]. Overrides [createChat] so the real one —
-/// which builds an [InferenceChat] and opens a session — is never reached.
-class FakeInferenceModel extends InferenceModel {
+/// Stand-in for [InferenceModel]. Implements [InferenceModel] directly so
+/// [openChat] can be recorded without opening a real engine session.
+class FakeInferenceModel implements InferenceModel {
   FakeInferenceModel({this.fileType = ModelFileType.litertlm});
 
-  /// Arguments of every [createChat] call, in order.
+  /// Arguments of every [openChat] call, in order.
   final List<
     ({
       String? systemInstruction,
@@ -96,7 +102,7 @@ class FakeInferenceModel extends InferenceModel {
       int? maxOutputTokens,
     })
   >
-  createChatCalls =
+  openChatCalls =
       <
         ({
           String? systemInstruction,
@@ -110,7 +116,7 @@ class FakeInferenceModel extends InferenceModel {
         })
       >[];
 
-  /// Chats handed out by [createChat], in order.
+  /// Chats handed out by [openChat], in order.
   final List<FakeInferenceChat> chats = <FakeInferenceChat>[];
 
   final List<void Function()> _closeListeners = <void Function()>[];
@@ -121,28 +127,10 @@ class FakeInferenceModel extends InferenceModel {
   final ModelFileType fileType;
 
   @override
-  InferenceModelSession? get session => null;
-
-  @override
   int get maxTokens => 2048;
 
   @override
   PreferredBackend? get activeBackend => null;
-
-  @override
-  Future<InferenceModelSession> createSession({
-    double temperature = .8,
-    int randomSeed = 1,
-    int topK = 1,
-    double? topP,
-    String? loraPath,
-    bool? enableVisionModality,
-    bool? enableAudioModality,
-    String? systemInstruction,
-    bool enableThinking = false,
-    List<Tool> tools = const <Tool>[],
-    int? maxOutputTokens,
-  }) => throw UnimplementedError('FakeInferenceModel does not open sessions');
 
   /// Core registers a listener here to reset its singleton bookkeeping when an
   /// engine-built model closes. Fired by [close].
@@ -151,10 +139,10 @@ class FakeInferenceModel extends InferenceModel {
       _closeListeners.add(listener);
 
   @override
-  Future<InferenceChat> createChat({
-    double temperature = .8,
-    int randomSeed = 1,
-    int topK = 1,
+  Future<InferenceChat> openChat({
+    double? temperature,
+    int? randomSeed,
+    int? topK,
     double? topP,
     int tokenBuffer = 256,
     String? loraPath,
@@ -168,8 +156,9 @@ class FakeInferenceModel extends InferenceModel {
     int? maxFunctionBufferLength,
     String? systemInstruction,
     int? maxOutputTokens,
+    ResponseFormat? responseFormat,
   }) async {
-    createChatCalls.add((
+    openChatCalls.add((
       systemInstruction: systemInstruction,
       supportImage: supportImage,
       loraPath: loraPath,
@@ -181,7 +170,6 @@ class FakeInferenceModel extends InferenceModel {
     ));
     final FakeInferenceChat created = FakeInferenceChat();
     chats.add(created);
-    chat = created;
     return created;
   }
 
@@ -192,6 +180,9 @@ class FakeInferenceModel extends InferenceModel {
       listener();
     }
   }
+
+  @override
+  dynamic noSuchMethod(Invocation invocation) => super.noSuchMethod(invocation);
 }
 
 /// Stand-in for [ChatRuntimeGateway]. Hands out a fresh [FakeInferenceModel]

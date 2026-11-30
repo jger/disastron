@@ -3,9 +3,12 @@
 
 import 'package:disastron/features/inference/data/model_registry_store.dart';
 import 'package:disastron/features/inference/domain/inference_path_utils.dart';
-import 'package:flutter_edge_ai/core/di/service_registry.dart';
-import 'package:flutter_edge_ai/core/infrastructure/web_file_system_service.dart';
-import 'package:flutter_edge_ai/core/infrastructure/web_opfs_service.dart';
+// ignore: implementation_imports
+import 'package:flutter_edge_ai/src/di/service_registry.dart';
+// ignore: implementation_imports
+import 'package:flutter_edge_ai/src/infrastructure/web_file_system_service.dart';
+// ignore: implementation_imports
+import 'package:flutter_edge_ai/src/infrastructure/web_opfs_service.dart';
 
 void registerWebOpfsUrl(String filename) {
   final fs = ServiceRegistry.instance.fileSystemService;

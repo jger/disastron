@@ -1,6 +1,6 @@
 import 'package:disastron/features/inference/presentation/widgets/hugging_face_token_input.dart';
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Shown when a gated Hugging Face download starts without a stored token.
 /// Returns trimmed token on Continue; null if cancelled.

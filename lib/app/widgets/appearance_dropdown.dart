@@ -3,8 +3,8 @@ import 'dart:async';
 import 'package:disastron/app/app_appearance.dart';
 import 'package:disastron/app/appearance_provider.dart';
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 class AppearanceDropdown extends ConsumerWidget {
   const AppearanceDropdown({super.key});

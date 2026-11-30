@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Copyright (c) 2024-2026 Jannis Gerardis
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 enum AppToolKind { quickAction, settings, wikiArticle }
 

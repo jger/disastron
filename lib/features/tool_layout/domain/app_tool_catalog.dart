@@ -2,7 +2,7 @@
 // Copyright (c) 2024-2026 Jannis Gerardis
 
 import 'package:disastron/features/tool_layout/domain/app_tool.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Single source for tool ids, ordering, and static labels.
 abstract final class AppToolCatalog {

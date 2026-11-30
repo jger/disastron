@@ -2,8 +2,8 @@ import 'package:disastron/features/dashboard/domain/light_state_calculator.dart'
 import 'package:disastron/features/dashboard/domain/location_error_messages.dart';
 import 'package:disastron/features/dashboard/presentation/dashboard_weather_provider.dart';
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 class DashboardWeatherCard extends ConsumerWidget {
   const DashboardWeatherCard({super.key});

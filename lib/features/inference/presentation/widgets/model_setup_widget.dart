@@ -18,9 +18,9 @@ import 'package:disastron/features/inference/presentation/widgets/model_install_
 import 'package:disastron/features/inference/presentation/widgets/preset_download_metadata.dart';
 import 'package:easy_localization/easy_localization.dart';
 import 'package:file_picker/file_picker.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_edge_ai/flutter_edge_ai.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 bool hasPersistedHfToken(AsyncValue<String?> tokenAsync) {

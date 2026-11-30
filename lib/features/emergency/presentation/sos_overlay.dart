@@ -5,8 +5,8 @@ import 'package:disastron/features/emergency/presentation/sos_morse_tone.dart';
 import 'package:disastron/features/emergency/presentation/widgets/sos_morse_display.dart';
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:torch_light/torch_light.dart';
 import 'package:vibration/vibration.dart';
 

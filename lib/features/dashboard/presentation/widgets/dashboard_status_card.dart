@@ -5,8 +5,8 @@ import 'package:battery_plus/battery_plus.dart';
 import 'package:disastron/features/dashboard/presentation/dashboard_device_provider.dart';
 import 'package:disastron/features/dashboard/presentation/widgets/dashboard_weather_card.dart';
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 class DashboardStatusCard extends ConsumerWidget {
   const DashboardStatusCard({super.key});

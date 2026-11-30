@@ -6,7 +6,8 @@ import 'package:disastron/features/inference/data/pending_model_download_store.d
 import 'package:disastron/features/inference/domain/inference_path_utils.dart';
 import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter_edge_ai/flutter_edge_ai.dart';
-import 'package:flutter_edge_ai/mobile/smart_downloader.dart';
+// ignore: implementation_imports
+import 'package:flutter_edge_ai/src/mobile/smart_downloader.dart';
 import 'package:path_provider/path_provider.dart';
 
 /// Result of checking whether a pending download can be resumed.

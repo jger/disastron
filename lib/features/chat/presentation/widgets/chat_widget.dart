@@ -4,8 +4,8 @@ import 'package:disastron/features/chat/presentation/widgets/accident_chips_pane
 import 'package:disastron/features/chat/presentation/widgets/chat_input_field.dart';
 import 'package:disastron/features/chat/presentation/widgets/chat_message.dart';
 import 'package:disastron/features/chat/presentation/widgets/gemma_input_field.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_edge_ai/flutter_edge_ai.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ChatListWidget extends StatelessWidget {
   const ChatListWidget({

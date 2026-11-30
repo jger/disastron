@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// In-app appearance (not system); includes dedicated high-contrast themes.
 enum AppAppearanceMode { light, dark, lightHighContrast, darkHighContrast }

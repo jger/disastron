@@ -3,7 +3,7 @@
 
 import 'package:auto_route/auto_route.dart';
 import 'package:disastron/features/chat/presentation/widgets/chat_screen.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 @RoutePage()
 class MessagesPage extends StatelessWidget {

@@ -45,10 +45,10 @@ void main() {
       expect(gateway.calls.single.maxNumImages, 3);
 
       final FakeInferenceModel model = gateway.models.single;
-      expect(model.createChatCalls, hasLength(1));
-      expect(model.createChatCalls.single.systemInstruction, 'sys');
-      expect(model.createChatCalls.single.supportImage, isTrue);
-      expect(model.createChatCalls.single.loraPath, '/lora.bin');
+      expect(model.openChatCalls, hasLength(1));
+      expect(model.openChatCalls.single.systemInstruction, 'sys');
+      expect(model.openChatCalls.single.supportImage, isTrue);
+      expect(model.openChatCalls.single.loraPath, '/lora.bin');
     });
 
     test(
@@ -79,7 +79,7 @@ void main() {
       // createChat() defaults an omitted modelType to gemmaIt, which would put
       // a gemma4 model on gemmaIt's thinking-filter branch.
       expect(
-        gateway.models.single.createChatCalls.single.modelType,
+        gateway.models.single.openChatCalls.single.modelType,
         ModelType.gemma4,
       );
     });
@@ -94,7 +94,7 @@ void main() {
         await service.init(useNativeChecklistTools: true);
 
         expect(service.usesNativeChecklistTools, isTrue);
-        final call = gateway.models.single.createChatCalls.single;
+        final call = gateway.models.single.openChatCalls.single;
         expect(call.supportsFunctionCalls, isTrue);
         expect(call.tools.single.name, kUpdateChecklistToolName);
         expect(call.enableThinking, isFalse);
@@ -111,7 +111,7 @@ void main() {
 
       expect(service.usesNativeChecklistTools, isFalse);
       expect(
-        gateway.models.single.createChatCalls.single.supportsFunctionCalls,
+        gateway.models.single.openChatCalls.single.supportsFunctionCalls,
         isNot(true),
       );
     });
@@ -121,7 +121,7 @@ void main() {
 
       await service.init();
 
-      expect(gateway.models.single.createChatCalls.single.modelType, isNull);
+      expect(gateway.models.single.openChatCalls.single.modelType, isNull);
     });
 
     test('reuses the loaded model when the vision flag is unchanged', () async {
@@ -131,7 +131,7 @@ void main() {
       expect(gateway.calls, hasLength(1), reason: 'weights reloaded');
       final FakeInferenceModel model = gateway.models.single;
       expect(model.closeCount, 0);
-      expect(model.createChatCalls, hasLength(2));
+      expect(model.openChatCalls, hasLength(2));
     });
 
     test('closes the previous chat when re-initializing', () async {

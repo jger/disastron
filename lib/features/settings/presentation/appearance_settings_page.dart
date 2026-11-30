@@ -3,7 +3,7 @@ import 'package:disastron/app/widgets/appearance_dropdown.dart';
 import 'package:disastron/app/widgets/language_dropdown.dart';
 import 'package:disastron/router/routes.gr.dart';
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 @RoutePage()
 class AppearanceSettingsPage extends StatelessWidget {

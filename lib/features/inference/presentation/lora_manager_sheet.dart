@@ -3,8 +3,8 @@ import 'package:disastron/features/inference/presentation/local_gemma_model_prov
 import 'package:disastron/features/inference/presentation/lora_add_dialog.dart';
 import 'package:disastron/features/inference/presentation/lora_provider.dart';
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 class LoraManagerSheet extends ConsumerWidget {
   const LoraManagerSheet({

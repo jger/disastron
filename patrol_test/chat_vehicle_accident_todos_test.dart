@@ -6,8 +6,8 @@
 //
 // Prereq: `make patrol-prepare` on the connected device/emulator.
 
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:patrol/patrol.dart';
 
 import 'support/chat_patrol_boot.dart';

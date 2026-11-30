@@ -19,6 +19,7 @@ analyzer:
 
   exclude:
     - "**/*.g.dart"
+    - "**/*.gr.dart"
     - "**/*.freezed.dart"
     - "lib/app/core/icons/*"
     - "lib/generated/**"

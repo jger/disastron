@@ -9,8 +9,8 @@ import 'package:disastron/core/bootstrap/app_bootstrap.dart';
 import 'package:disastron/features/inference/inference_bootstrap.dart';
 import 'package:disastron/router/providers/app_router_provider.dart';
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();

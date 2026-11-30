@@ -2,7 +2,7 @@
 // Copyright (c) 2024-2026 Jannis Gerardis
 
 import 'package:disastron/features/dashboard/presentation/widgets/dashboard_home_body.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class DashboardPage extends StatelessWidget {
   const DashboardPage({super.key});

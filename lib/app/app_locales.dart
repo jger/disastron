@@ -1,7 +1,7 @@
 /// Supported UI / wiki locale codes (matches `assets/translations/*.json`).
 library;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// BCP-style codes used in prefs and wiki pack folders (`assets/wiki/<code>/`).
 abstract final class AppLocales {

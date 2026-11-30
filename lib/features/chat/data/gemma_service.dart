@@ -158,7 +158,7 @@ class GemmaLocalService {
 
     await _chat?.close();
     _chat = null;
-    _chat = await _model!.createChat(
+    _chat = await _model!.openChat(
       systemInstruction: systemInstruction,
       supportImage: supportImage,
       loraPath: loraPath,

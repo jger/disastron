@@ -24,11 +24,12 @@ InferenceBackend inferenceBackendForFileType(ModelFileType fileType) {
       return InferenceBackend.mediapipe;
     case ModelFileType.builtIn:
     case ModelFileType.onnx:
-      // OS-native and ONNX models have no Disastron install path from URL/path.
+    case ModelFileType.gguf:
+      // OS-native, ONNX, and GGUF models have no Disastron install path from URL/path.
       throw ArgumentError.value(
         fileType,
         'fileType',
-        'builtIn/onnx models are not supported in this app',
+        'builtIn/onnx/gguf models are not supported in this app',
       );
   }
 }

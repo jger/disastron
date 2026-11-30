@@ -3,7 +3,7 @@
 
 import 'package:disastron/features/home/presentation/widgets/app_app_bar.dart';
 import 'package:disastron/features/home/presentation/widgets/app_drawer.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class AppScaffold extends StatefulWidget {
   const AppScaffold({

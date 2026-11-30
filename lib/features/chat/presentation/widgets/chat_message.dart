@@ -1,9 +1,9 @@
 import 'package:disastron/shared/widgets/genui_card.dart';
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_edge_ai/flutter_edge_ai.dart';
 import 'package:flutter_markdown/flutter_markdown.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ChatMessageWidget extends StatelessWidget {
   const ChatMessageWidget({required this.message, super.key});

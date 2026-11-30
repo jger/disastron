@@ -2,9 +2,9 @@ import 'package:disastron/features/inference/presentation/local_gemma_model_prov
 import 'package:disastron/features/inference/presentation/widgets/hugging_face_token_input.dart';
 import 'package:easy_localization/easy_localization.dart';
 import 'package:file_picker/file_picker.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_edge_ai/flutter_edge_ai.dart' show CancelToken;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 class LoraAddDialog extends ConsumerStatefulWidget {
   const LoraAddDialog({required this.modelEntryId, super.key});
