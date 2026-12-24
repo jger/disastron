@@ -2,6 +2,13 @@
 
 All notable changes will be documented in this file.
 
+## [1.8.4](https://github.com/jger/disastron/compare/v1.8.3...v1.8.4) (2026-12-24)
+
+
+### Bug Fixes
+
+* include GlobalMaterialLocalizations delegates and add locale switching tests ([8795014](https://github.com/jger/disastron/commit/87950149d5e8aef744515045ba09811f18f53fd0))
+
 ## [1.8.3](https://github.com/jger/disastron/compare/v1.8.2...v1.8.3) (2026-11-30)
 
 
