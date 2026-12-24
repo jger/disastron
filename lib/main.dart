@@ -43,12 +43,17 @@ class MyApp extends ConsumerWidget {
     );
     final ThemeData lightFallback = themeForAppearance(AppAppearanceMode.light);
     final ThemeData darkFallback = themeForAppearance(AppAppearanceMode.dark);
+    final List<LocalizationsDelegate<dynamic>> localizationsDelegates =
+        <LocalizationsDelegate<dynamic>>{
+          ...context.localizationDelegates,
+          ...GlobalMaterialLocalizations.delegates,
+        }.toList(growable: false);
     return appearance.when(
       data: (AppAppearanceMode mode) {
         return MaterialApp.router(
           themeMode: mode.isDark ? ThemeMode.dark : ThemeMode.light,
           debugShowCheckedModeBanner: false,
-          localizationsDelegates: context.localizationDelegates,
+          localizationsDelegates: localizationsDelegates,
           supportedLocales: context.supportedLocales,
           locale: context.locale,
           routeInformationParser: router.defaultRouteParser(),
@@ -68,7 +73,7 @@ class MyApp extends ConsumerWidget {
       },
       loading: () => MaterialApp(
         debugShowCheckedModeBanner: false,
-        localizationsDelegates: context.localizationDelegates,
+        localizationsDelegates: localizationsDelegates,
         supportedLocales: context.supportedLocales,
         locale: context.locale,
         theme: lightFallback,
@@ -78,7 +83,7 @@ class MyApp extends ConsumerWidget {
       ),
       error: (Object _, StackTrace _) => MaterialApp(
         debugShowCheckedModeBanner: false,
-        localizationsDelegates: context.localizationDelegates,
+        localizationsDelegates: localizationsDelegates,
         supportedLocales: context.supportedLocales,
         locale: context.locale,
         theme: lightFallback,
